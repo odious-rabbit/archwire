@@ -1,0 +1,21 @@
+archwire/
+├── Cargo.toml
+├── README.md
+├── .gitignore
+└── src/
+    ├── main.rs
+    ├── app.rs
+    ├── events.rs
+    ├── git/
+    │   ├── mod.rs
+    │   ├── repo.rs
+    │   ├── status.rs
+    │   └── commit.rs
+    ├── data/
+    │   └── packages.rs
+    └── ui/
+        ├── mod.rs
+        ├── dashboard.rs
+        ├── packages.rs
+        ├── scripts.rs
+        └── help.rsr was
